@@ -57,7 +57,7 @@ Run the app locally:
 streamlit run streamlit-face-classifier.py
 ```
 
-The app expects a saved model checkpoint (created by the notebook). If your checkpoint is stored in a specific folder (for example `artifacts/`), update the path inside `streamlit-face-classifier.py` if needed.
+The app expects a saved model checkpoint (created by the notebook).
 
 ## Tools
 
